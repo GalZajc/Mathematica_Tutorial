@@ -45,7 +45,7 @@ Pravilna števila po smereh so 23, 21, 21 in 13, skupaj 78 parabol. Stara rešit
 
 ### Naloga 7, piramide iz palčk: 4601 → 4147
 
-Uradna rešitev je preverila samo, ali so vse 4 ploskve veljavni trikotniki. To ni dovolj, saj se morajo ploskve tudi zapreti v prostoru. Dodan je pogoj, da je Cayley-Mengerjeva determinanta (288 V²) pozitivna. Primer kompleta, kjer obstajajo sami veljavni trikotniki, piramide pa ni, je 19. komplet.
+Uradna rešitev je preverila samo, ali so vse 4 ploskve veljavni trikotniki. To ni dovolj, saj se morajo ploskve tudi zapreti v prostoru. Dodan je pogoj, da je Cayley-Mengerjeva determinanta (288 V²) pozitivna. Primer kompleta, kjer obstajajo sami veljavni trikotniki, piramide pa ni, je 19. komplet. Takih kompletov je 454; na dnu `7. rešitev.nb` je dodana celica, ki jih nekaj nariše in pokaže, za koliko je zadnja palčka prekratka ali predolga.
 
 Preverjeno še drugače: pogoj z Gramovo matriko v Pythonu da prav tako 4147, samo s trikotniki pa starih 4601.
 
